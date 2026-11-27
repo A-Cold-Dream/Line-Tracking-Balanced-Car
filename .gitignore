@@ -1,0 +1,7 @@
+/MDK-ARM/OLED/
+/MDK-ARM/build/
+/MDK-ARM/*.lst
+*.uvguix.*
+*.uvoptx
+/MDK-ARM/.vscode/c_cpp_properties.json
+/MDK-ARM/.vscode/settings.json
